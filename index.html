@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Alex's Wishlist — Christmas &amp; NY 2027</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-soft: #f3efe9;
+      --ink: #1c1917;
+      --muted: #67605a;
+      --border: #e6dfd5;
+      --accent: #9a4e2f;
+      --accent-soft: #f6ebe5;
+      --green: #1f6e4a;
+      --green-bg: #e6f4ec;
+      --amber: #945d0a;
+      --amber-bg: #fcf3de;
+      --red: #a32c2c;
+      --red-bg: #fbeaea;
+      --radius: 16px;
+      --shadow: 0 2px 10px rgba(28, 25, 23, 0.04);
+      --shadow-hover: 0 10px 26px rgba(28, 25, 23, 0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.85rem, 4vw, 2.45rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 560px;
+    }
+
+    .changelog-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .changelog-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      display: inline-block;
+    }
+
+    .update-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      background: var(--green-bg);
+      border: 1px solid rgba(31, 110, 74, 0.22);
+      color: var(--green);
+      font-size: 0.9rem;
+    }
+
+    .update-banner.visible { display: flex; }
+
+    .update-banner button {
+      border: none;
+      background: var(--green);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill:hover { border-color: var(--ink); color: var(--ink); }
+
+    .pill.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .price-select {
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card-media {
+      position: relative;
+      height: 210px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      border-bottom: 1px solid var(--surface-soft);
+    }
+
+    .card-media img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .card-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .badge-top { background: var(--accent-soft); color: var(--accent); }
+    .badge-option { background: var(--surface-soft); color: var(--muted); }
+    .badge-new { background: var(--green-bg); color: var(--green); }
+    .badge-updated { background: var(--amber-bg); color: var(--amber); }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .cat-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .price {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.3;
+      font-weight: 650;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+      padding-top: 12px;
+      border-top: 1px solid var(--surface-soft);
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-link:first-child {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .btn-link:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .notes-panel {
+      margin-top: 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+    }
+
+    .notes-panel summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .notes-panel summary::-webkit-details-marker { display: none; }
+    .notes-panel summary::after { content: "+"; font-size: 1.2rem; color: var(--muted); }
+    .notes-panel[open] summary::after { content: "−"; }
+
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--surface-soft);
+      font-size: 0.9rem;
+    }
+
+    .notes-grid h3 {
+      margin: 0 0 8px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .notes-grid ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--ink);
+    }
+
+    .notes-grid li { margin-bottom: 4px; }
+
+    dialog {
+      width: min(620px, calc(100vw - 28px));
+      max-height: 82vh;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 0;
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+    }
+
+    dialog::backdrop {
+      background: rgba(28, 25, 23, 0.45);
+      backdrop-filter: blur(3px);
+    }
+
+    .dialog-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: var(--surface);
+    }
+
+    .dialog-head h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .close-btn {
+      border: none;
+      background: var(--surface-soft);
+      color: var(--ink);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .dialog-body {
+      padding: 18px 22px 24px;
+      overflow-y: auto;
+    }
+
+    .log-entry {
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--surface-soft);
+    }
+
+    .log-entry:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .log-date {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .log-summary {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .diff-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .diff-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+
+    .chip {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .chip-added { background: var(--green-bg); color: var(--green); }
+    .chip-updated { background: var(--amber-bg); color: var(--amber); }
+    .chip-removed { background: var(--red-bg); color: var(--red); }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow" id="occasion">Christmas &amp; NY 2027</div>
+        <h1 id="title">Alex's Wishlist</h1>
+        <p class="subtitle" id="subtitle"></p>
+      </div>
+      <button type="button" class="changelog-btn" id="openChangelog">
+        <span class="dot"></span>
+        <span id="changelogBtnText">What Changed</span>
+      </button>
+    </header>
+
+    <div class="update-banner" id="updateBanner" role="status">
+      <span id="updateBannerText">This wishlist was updated since your last visit.</span>
+      <button type="button" id="bannerViewBtn">See what changed</button>
+    </div>
+
+    <div class="controls">
+      <div class="pills" id="categoryPills" role="tablist" aria-label="Categories"></div>
+      <select class="price-select" id="priceFilter" aria-label="Filter by price">
+        <option value="all">All prices</option>
+        <option value="under30">Under €30</option>
+        <option value="30to50">€30 – €50</option>
+        <option value="over50">€50+</option>
+      </select>
+    </div>
+
+    <main class="grid" id="grid"></main>
+
+    <details class="notes-panel">
+      <summary>Already Owned &amp; Quick Notes (Helpful Context)</summary>
+      <div class="notes-grid">
+        <div>
+          <h3>Already Owned — No Duplicates Needed</h3>
+          <ul id="ownedList"></ul>
+        </div>
+        <div>
+          <h3>Please Skip</h3>
+          <ul id="avoidList"></ul>
+        </div>
+      </div>
+    </details>
+
+    <footer id="footerMeta"></footer>
+  </div>
+
+  <dialog id="changelogDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-head">
+      <h2 id="dialogTitle">What Changed</h2>
+      <button type="button" class="close-btn" id="closeChangelog" aria-label="Close">&times;</button>
+    </div>
+    <div class="dialog-body" id="changelogBody"></div>
+  </dialog>
+
+  <script>
+    const SEEN_KEY = 'alex_wishlist_seen_v';
+    let DATA = null;
+    let activeCategory = 'all';
+    let activePrice = 'all';
+
+    function esc(str) {
+      const el = document.createElement('span');
+      el.textContent = str ?? '';
+      return el.innerHTML;
+    }
+
+    function catName(id) {
+      const found = DATA.categories.find(c => c.id === id);
+      return found ? found.label : id;
+    }
+
+    function matchesPrice(item) {
+      if (activePrice === 'all') return true;
+      if (activePrice === 'under30') return item.priceEur < 30;
+      if (activePrice === '30to50') return item.priceEur >= 30 && item.priceEur <= 50;
+      if (activePrice === 'over50') return item.priceEur > 50;
+      return true;
+    }
+
+    function renderPills() {
+      const container = document.getElementById('categoryPills');
+      container.innerHTML = DATA.categories.map(cat => {
+        const count = cat.id === 'all'
+          ? DATA.items.length
+          : DATA.items.filter(i => i.category === cat.id).length;
+        return `<button type="button" class="pill ${activeCategory === cat.id ? 'active' : ''}" data-cat="${esc(cat.id)}">${esc(cat.label)} (${count})</button>`;
+      }).join('');
+
+      container.querySelectorAll('.pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat;
+          renderPills();
+          renderGrid();
+        });
+      });
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('grid');
+      const filtered = DATA.items.filter(item =>
+        (activeCategory === 'all' || item.category === activeCategory) && matchesPrice(item)
+      );
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty">No items match this filter — try another category or price range.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const priorityBadge = item.priority === 'top-pick'
+          ? `<span class="badge badge-top">★ Top Pick</span>`
+          : `<span class="badge badge-option">Nice Option</span>`;
+
+        let changeBadge = '';
+        if (DATA.meta.version > 1 && item.changeTag === 'added') {
+          changeBadge = `<span class="badge badge-new">New</span>`;
+        } else if (DATA.meta.version > 1 && item.changeTag === 'updated') {
+          changeBadge = `<span class="badge badge-updated">Updated</span>`;
+        }
+
+        const linksHtml = item.links.map(l =>
+          `<a class="btn-link" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`
+        ).join('');
+
+        return `
+          <article class="card">
+            <div class="card-media">
+              <div class="card-badges">${priorityBadge}${changeBadge}</div>
+              <img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy" onerror="this.style.display='none'" />
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="cat-label">${esc(catName(item.category))}</span>
+                <span class="price">${esc(item.priceDisplay)}</span>
+              </div>
+              <h2>${esc(item.title)}</h2>
+              <p>${esc(item.note)}</p>
+              <div class="links">${linksHtml}</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderChangelog() {
+      const body = document.getElementById('changelogBody');
+      body.innerHTML = DATA.changelog.map(entry => {
+        const itemsHtml = entry.changes.map(c => `
+          <li class="diff-item">
+            <span class="chip chip-${esc(c.type)}">${esc(c.type)}</span>
+            <div><strong>${esc(c.item)}:</strong> ${esc(c.detail)}</div>
+          </li>
+        `).join('');
+        return `
+          <section class="log-entry">
+            <div class="log-date">v${esc(String(entry.version))} · ${esc(entry.date)}</div>
+            <div class="log-summary">${esc(entry.summary)}</div>
+            <ul class="diff-list">${itemsHtml}</ul>
+          </section>
+        `;
+      }).join('');
+    }
+
+    function markSeen() {
+      try { localStorage.setItem(SEEN_KEY, String(DATA.meta.version)); } catch (_) {}
+      document.getElementById('updateBanner').classList.remove('visible');
+    }
+
+    async function init() {
+      const res = await fetch('./data.json?v=' + Date.now());
+      DATA = await res.json();
+
+      document.title = `${DATA.meta.title} — ${DATA.meta.occasion}`;
+      document.getElementById('occasion').textContent = DATA.meta.occasion;
+      document.getElementById('title').textContent = DATA.meta.title;
+      document.getElementById('subtitle').textContent = DATA.meta.forWhom;
+      document.getElementById('changelogBtnText').textContent =
+        `What Changed · v${DATA.meta.version} (${DATA.meta.lastUpdated})`;
+      document.getElementById('footerMeta').textContent =
+        `Last updated ${DATA.meta.lastUpdated} · Prices verified for Germany / Berlin delivery`;
+
+      document.getElementById('ownedList').innerHTML = DATA.owned.map(x => `<li>${esc(x)}</li>`).join('');
+      document.getElementById('avoidList').innerHTML = DATA.avoid.map(x => `<li>${esc(x)}</li>`).join('');
+
+      renderPills();
+      renderGrid();
+      renderChangelog();
+
+      let seen = 0;
+      try { seen = Number(localStorage.getItem(SEEN_KEY) || 0); } catch (_) {}
+      if (seen > 0 && seen < DATA.meta.version) {
+        const banner = document.getElementById('updateBanner');
+        document.getElementById('updateBannerText').textContent =
+          `Updated to v${DATA.meta.version} (${DATA.meta.lastUpdated}) since your last visit.`;
+        banner.classList.add('visible');
+      } else {
+        try { localStorage.setItem(SEEN_KEY, String(DATA.meta.version)); } catch (_) {}
+      }
+
+      document.getElementById('priceFilter').addEventListener('change', (e) => {
+        activePrice = e.target.value;
+        renderGrid();
+      });
+
+      const dialog = document.getElementById('changelogDialog');
+      const openDialog = () => { dialog.showModal(); markSeen(); };
+      document.getElementById('openChangelog').addEventListener('click', openDialog);
+      document.getElementById('bannerViewBtn').addEventListener('click', openDialog);
+      document.getElementById('closeChangelog').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (e) => {
+        const rect = dialog.getBoundingClientRect();
+        const inside = e.clientX >= rect.left && e.clientX <= rect.right &&
+                       e.clientY >= rect.top && e.clientY <= rect.bottom;
+        if (!inside) dialog.close();
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>

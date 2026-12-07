@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "Alex's Wishlist",
+    "occasion": "Christmas & NY 2027",
+    "forWhom": "For Tania — pick one bigger item or mix & match a few smaller ones ✨",
+    "version": 1,
+    "lastUpdated": "2026-12-07",
+    "currency": "EUR"
+  },
+  "categories": [
+    { "id": "all", "label": "All" },
+    { "id": "coffee", "label": "Coffee Brewing" },
+    { "id": "books", "label": "Books (EN)" },
+    { "id": "calisthenics", "label": "Calisthenics" },
+    { "id": "recovery", "label": "Recovery & Massage" }
+  ],
+  "items": [
+    {
+      "id": "hario-v60-switch-03",
+      "title": "Hario V60 Switch Immersion Dripper (Glass, Size 03)",
+      "category": "coffee",
+      "priceEur": 37.49,
+      "priceDisplay": "from €37.49",
+      "priority": "top-pick",
+      "changeTag": "added",
+      "image": "https://cdn.idealo.com/folder/Product/204131/6/204131654/s1_produktbild_mittelgross/hario-v60-tauchtroepfer-03-klar.jpg",
+      "note": "Hybrid pour-over + immersion brewer in glass. Size 03 is ideal so I can easily brew for both of us at once (Size 02 is fine too for solo cups).",
+      "links": [
+        { "label": "Compare on Idealo DE", "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204131654_-v60-tauchtroepfer-03-klar-hario.html" },
+        { "label": "Search Amazon.de", "url": "https://www.amazon.de/s?k=Hario+V60+Switch+03" }
+      ]
+    },
+    {
+      "id": "timemore-black-mirror-basic-2",
+      "title": "Timemore Black Mirror Basic 2 Coffee Scale",
+      "category": "coffee",
+      "priceEur": 36.90,
+      "priceDisplay": "from €36.90",
+      "priority": "top-pick",
+      "changeTag": "added",
+      "image": "https://cdn.idealo.com/folder/Product/203479/6/203479635/s1_produktbild_mittelgross/timemore-black-mirror-scale-basic-2.jpg",
+      "note": "Replaces juggling my separate scale and timer. Wide platform fits the Hario Switch + carafe cleanly, USB-C rechargeable, with real-time pour flow-rate display.",
+      "links": [
+        { "label": "Compare on Idealo DE", "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203479635_-black-mirror-scale-basic-2-timemore.html" }
+      ]
+    },
+    {
+      "id": "oxo-brew-rapid-brewer",
+      "title": "OXO Brew Rapid Brewer (Travel Coffee)",
+      "category": "coffee",
+      "priceEur": 28.00,
+      "priceDisplay": "~€28",
+      "priority": "top-pick",
+      "changeTag": "added",
+      "image": "https://cdn.idealo.com/folder/Product/209544/4/209544440/s1_produktbild_mittelgross/oxo-brew-rapid-brewer.jpg",
+      "note": "Compact, rugged travel brewer for UCPA camp canteens & trips. Needs zero preheating, brews a rich concentrate in ~90 sec using any hot-water tap, and rinses clean in 5 seconds.",
+      "links": [
+        { "label": "Amazon.de (~€28)", "url": "https://www.amazon.de/dp/B0DC8JYJQX" },
+        { "label": "Idealo DE", "url": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=OXO+Rapid+Brewer" }
+      ]
+    },
+    {
+      "id": "wild-ocean-pickford",
+      "title": "Wild Ocean: A Journey to the Earth's Last Wild Coasts (EN Hardcover)",
+      "category": "books",
+      "priceEur": 61.80,
+      "priceDisplay": "€61.80",
+      "priority": "top-pick",
+      "changeTag": "added",
+      "image": "https://media1.jpc.de/image/w468/front/0/9780500030530.jpg",
+      "note": "Huge, vivid 400-page coffee-table album (English edition, Thames & Hudson) featuring South Africa's Transkei Wild Coast plus global ocean & coastal wildlife. Free DE shipping at jpc.de.",
+      "links": [
+        { "label": "jpc.de (€61.80, free DE shipping)", "url": "https://www.jpc.de/jpcng/books/detail/-/art/peter-pickford-wild-ocean/hnum/12206394" },
+        { "label": "Blackwell's (€70.82 incl. DE delivery)", "url": "https://blackwells.co.uk/bookshop/product/9780500030530" }
+      ]
+    },
+    {
+      "id": "wooden-mini-parallettes",
+      "title": "4FIZJO Wooden Mini Parallettes (Calisthenics / Handstand)",
+      "category": "calisthenics",
+      "priceEur": 23.99,
+      "priceDisplay": "€23.99",
+      "priority": "top-pick",
+      "changeTag": "added",
+      "image": "https://contents.mediadecathlon.com/m23499013/k$32110d2ffd7c60493fcbe7d49b6a6dd9/picture.jpg?format=auto&f=800x0",
+      "note": "Solid wood push-up / L-sit / handstand bars that protect wrists during indoor training — great value without the €50+ brand markup.",
+      "links": [
+        { "label": "Decathlon DE (€23.99)", "url": "https://www.decathlon.de/p/mp/holz-parallettes-liegestutzgriffe-calisthenics-handstandklotze-4fizjo/145cbaf8-c63c-4288-a886-c51755cd6308/c314" }
+      ]
+    },
+    {
+      "id": "cork-yoga-blocks-pair",
+      "title": "BODHI Natural Cork Yoga Blocks (Pair)",
+      "category": "calisthenics",
+      "priceEur": 20.99,
+      "priceDisplay": "€20.99",
+      "priority": "option",
+      "changeTag": "added",
+      "image": "https://contents.mediadecathlon.com/m21025648/k$6e6e420ea411cdae5432781cfb8ab53e/picture.jpg?format=auto&f=800x0",
+      "note": "Firm cork (unlike foam, doesn't squish under bodyweight) — super useful for elevated pike & straddle press-to-handstand drills.",
+      "links": [
+        { "label": "Decathlon DE — Pair (€20.99)", "url": "https://www.decathlon.de/p/mp/yoga-kork-klotz-set/aadeab52-6a9c-4be0-b963-cc937740ca9c/c27" }
+      ]
+    },
+    {
+      "id": "press-to-hs-small-kit",
+      "title": "Press-to-Handstand Small Add-Ons (Sliders + Ankle Weights)",
+      "category": "calisthenics",
+      "priceEur": 22.98,
+      "priceDisplay": "€8.99 – €22.98",
+      "priority": "option",
+      "changeTag": "added",
+      "image": "https://contents.mediadecathlon.com/m21778739/k$9a8c36ce26ebb8e988863fa89c7c59ab/picture.jpg?format=auto&f=800x0",
+      "note": "Easy small add-ons for indoor press-to-handstand drills: gliding discs for pike/straddle slide-ins (€8.99) and 2×1 kg ankle weights for seated compression lifts (€13.99).",
+      "links": [
+        { "label": "4FIZJO Sliding Discs (€8.99)", "url": "https://www.decathlon.de/p/mp/sliding-discs-2er-set-gleitscheiben-core-sliders-fitness-blau-4fizjo/c2683995-ee3e-49c9-9d0f-9ed2ec3eb0f1/c1" },
+        { "label": "DOMYOS 2×1 kg Ankle Weights (€13.99)", "url": "https://www.decathlon.de/p/gewichtsmanschetten-hand-und-fussgelenke-2-1-kg/352450/c382c108m8859134" }
+      ]
+    },
+    {
+      "id": "decathlon-recovery-500",
+      "title": "Decathlon 3-in-1 Recovery 500 Massage Kit",
+      "category": "recovery",
+      "priceEur": 19.99,
+      "priceDisplay": "€19.99",
+      "priority": "top-pick",
+      "changeTag": "added",
+      "image": "https://contents.mediadecathlon.com/p2859814/k$dec427d90543e1524f4360fcf2ce3119/picture.jpg?format=auto&f=800x0",
+      "note": "Roller, massage ball, and massage stick packed into one compact tube (4.8★ / 2,200+ reviews). Great all-rounder for cycling legs & back.",
+      "links": [
+        { "label": "Decathlon DE (€19.99)", "url": "https://www.decathlon.de/p/massageset-3-in-1-recovery-500-rolle-ball-und-stab/325151/c1c340m8585293" }
+      ]
+    },
+    {
+      "id": "triggerpoint-acucurve-cane",
+      "title": "TriggerPoint AcuCurve Cane (Back & Shoulders)",
+      "category": "recovery",
+      "priceEur": 29.90,
+      "priceDisplay": "€29.90",
+      "priority": "top-pick",
+      "changeTag": "added",
+      "image": "https://contents.mediadecathlon.com/m1554616/k$b9d81684a265bba80de2744cd53d6c77/picture.jpg?format=auto&f=800x0",
+      "note": "Ergonomic trigger-point hook for reaching knots between shoulder blades, neck, and lats with pinpoint control (awesome after handstands & rides).",
+      "links": [
+        { "label": "Decathlon DE (€29.90)", "url": "https://www.decathlon.de/p/mp/acucurve-cane-massage-stick-fur-gezielte-muskelentspannung/73d569f2-c2c5-4ee0-a935-f1812e9f740a/c20" }
+      ]
+    },
+    {
+      "id": "cork-massage-trio",
+      "title": "4FIZJO Natural Cork Massage Trio (Roller + Duoball + Ball)",
+      "category": "recovery",
+      "priceEur": 34.97,
+      "priceDisplay": "€8.99 – €34.97",
+      "priority": "option",
+      "changeTag": "added",
+      "image": "https://contents.mediadecathlon.com/m34942944/k$87201f5e8d13175f6c722ae84f6ffd9e/picture.jpg?format=auto&f=800x0",
+      "note": "Clean natural cork alternative to black plastic foam (either as a full 3-piece set for €34.97 or pick individual pieces — the small cork ball is great for forearms/wrists).",
+      "links": [
+        { "label": "30 cm Cork Roller (€14.99)", "url": "https://www.decathlon.de/p/mp/faszienrolle-kork-30-cm-massagerolle-yoga-fitness-4fizjo/15000809-c3aa-430b-b6aa-c41713df66f3/c30" },
+        { "label": "Cork Duoball 6.5 cm (€10.99)", "url": "https://www.decathlon.de/p/mp/duoball-kork-6-5-cm-doppelball-massagekugel-faszien-4fizjo/c6e2077a-515a-47ac-b876-4a856f08b7ce/c27" },
+        { "label": "Cork Ball 6.5 cm (€8.99)", "url": "https://www.decathlon.de/p/mp/massageball-kork-6-5-cm-faszienball-triggerpunkt-massage-4fizjo/096178f4-74b5-4e82-8961-b9bdd353e596/c27" }
+      ]
+    }
+  ],
+  "owned": [
+    "Kingrinder K6 hand coffee grinder",
+    "Chiato temp-control gooseneck kettle",
+    "Slackline (tree walking strap)"
+  ],
+  "avoid": [
+    "Massage guns & acupressure spike mats",
+    "German/Russian editions for physical visual books (English only)",
+    "Physical fiction novels (I prefer reading fiction on e-reader)"
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "date": "2026-12-07",
+      "summary": "Published initial Christmas & NY 2027 wishlist",
+      "changes": [
+        { "type": "added", "item": "Coffee Brewing", "detail": "Hario V60 Switch (Glass 03), Timemore Black Mirror Basic 2 scale, OXO Brew Rapid Brewer for UCPA travel" },
+        { "type": "added", "item": "Books (EN)", "detail": "Wild Ocean (Peter & Beverly Pickford, EN hardcover)" },
+        { "type": "added", "item": "Calisthenics", "detail": "4FIZJO Wooden Mini Parallettes, Cork Yoga Blocks, Press-to-Handstand Sliders & Ankle Weights" },
+        { "type": "added", "item": "Recovery & Massage", "detail": "Decathlon 3-in-1 Recovery 500 Kit, TriggerPoint AcuCurve Cane, 4FIZJO Natural Cork Trio" }
+      ]
+    }
+  ]
+}
